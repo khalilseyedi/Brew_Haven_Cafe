@@ -8,20 +8,27 @@
     <title>Brew Haven</title>
 </head>
 <body>
+<!-- Header -->
 <header>
     <div class="container-site">
         <nav>
             <div class="right-menu">
-                <button class="hamburger-menu" aria-label="باز کردن منو">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon">
-                        <path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/>
+                <button class="hamburger-menu" aria-label="باز کردن منو" aria-expanded="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                         class="lucide lucide-menu preview-icon">
+                        <path d="M4 5h16"/>
+                        <path d="M4 12h16"/>
+                        <path d="M4 19h16"/>
                     </svg>
                 </button>
-                <a class="logo">
-                    کافه Brew Haven
+                <a href="#home" class="logo">
+                    <span class="cafe">کافه</span>
+                    Brew Haven
                     <svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"
-                         width="583.05px" height="583.05px" viewBox="0 0 583.05 583.05" style="enable-background:new 0 0 583.05 583.05;"
+                         width="583.05px" height="583.05px" viewBox="0 0 583.05 583.05"
+                         style="enable-background:new 0 0 583.05 583.05;"
                          xml:space="preserve">
             <g>
 	        <g id="Layer_1_37_">
@@ -41,33 +48,97 @@
             </g>
         </svg>
                 </a>
+                <!-- dropdown menu -->
+                <div class="dropdown">
+                    <div class="logo-dropdown">
+                        <a href="#home" class="logo">
+                            کافه Brew Haven
+                            <svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"
+                                 width="583.05px" height="583.05px" viewBox="0 0 583.05 583.05"
+                                 style="enable-background:new 0 0 583.05 583.05;"
+                                 xml:space="preserve">
+                                    <g>
+	                                   <g id="Layer_1_37_">
+		                             <g>
+			                        <path d="M217.575,231.15c30.6-49.725,73.95-87.975,122.399-108.375C297.9,42.45,221.4-4.725,148.725,0.375
+			                        	c33.15,36.975,61.2,100.725,66.3,206.55C216.3,215.85,217.575,223.5,217.575,231.15z"/>
+                                         <path d="M152.55,210.75C147.45,93.45,110.475,45,81.15,24.6c-71.4,47.175-98.175,155.55-61.2,257.55
+			                            	c29.325,79.05,89.25,133.874,153,151.725c-3.825-30.601-3.825-62.476,2.55-94.351C164.025,302.55,155.1,260.475,152.55,210.75z"
+                                         />
+                                         <path d="M501.9,168.675c-29.325,20.4-66.301,68.85-71.4,184.875c-5.1,105.825-36.975,178.5-77.775,228.225
+				                            c5.101,0,10.2,1.275,15.301,1.275c79.05,0,159.375-62.475,195.074-156.825C600.075,322.95,573.3,215.85,501.9,168.675z"/>
+                                         <path d="M433.05,145.725c-3.825,0-7.649,0-12.75,0c-79.05,0-159.375,61.2-195.075,156.825
+			                            	c-38.25,103.275-10.2,210.375,61.2,257.55c39.525-40.8,75.226-104.55,79.05-207.825C371.85,245.175,399.9,182.7,433.05,145.725z"
+                                         />
+                                     </g>
+                                       </g>
+                                    </g>
+                            </svg>
+                        </a>
+                    </div>
+                    <button class="close-icon" aria-label="بستن منو">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                            <path fill-rule="evenodd"
+                                  d="M5.47 5.47a.75.75 0 0 1 1.06 0L12 10.94l5.47-5.47a.75.75 0 1 1 1.06 1.06L13.06 12l5.47 5.47a.75.75 0 1 1-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 0 1-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 0 1 0-1.06Z"
+                                  clip-rule="evenodd"/>
+                        </svg>
+                    </button>
+                    <ul class="dropdown-menu">
+                        <li><a href="#home">خانه</a></li>
+                        <li><a href="#coffee">قهوه</a></li>
+                        <li><a href="#dessert">کیک و دسر</a></li>
+                        <li><a href="#about">درباره ما</a></li>
+                        <li><a href="#contact">تماس با ما</a></li>
+                    </ul>
+                </div>
             </div>
             <ul class="navbar">
-                <li><a href="#">خانه</a></li>
-                <li><a href="#">قهوه</a></li>
-                <li><a href="#">کیک و دسر</a></li>
-                <li><a href="#">درباره ما</a></li>
-                <li><a href="#">تماس با ما</a></li>
+                <li><a href="#home">خانه</a></li>
+                <li><a href="#coffee">قهوه</a></li>
+                <li><a href="#dessert">کیک و دسر</a></li>
+                <li><a href="#about">درباره ما</a></li>
+                <li><a href="#contact">تماس با ما</a></li>
             </ul>
             <div class="left-menu">
-                <button class="search" aria-label="جستجو در محصولات">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search preview-icon">
-                        <path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/>
-                    </svg>
-                </button>
+                <form class="search">
+                    <input type="search" placeholder="جستجو در کافه" aria-label="جستجو">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor"
+                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                             class="lucide lucide-search preview-icon">
+                            <path d="m21 21-4.34-4.34"/>
+                            <circle cx="11" cy="11" r="8"/>
+                        </svg>
+                </form>
                 <button class="cart" aria-label="مشاهده سبد خرید">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart preview-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                         stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                         class="lucide lucide-shopping-cart preview-icon">
                         <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"/>
                         <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"/>
-                        <circle cx="18" cy="20" r="2"/><circle cx="8" cy="20" r="2"/>
+                        <circle cx="18" cy="20" r="2"/>
+                        <circle cx="8" cy="20" r="2"/>
                     </svg>
+                    <span class="count">0</span>
                 </button>
             </div>
         </nav>
     </div>
 </header>
+<div class="search-bar">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor"
+         stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+         class="lucide lucide-search preview-icon">
+        <path d="m21 21-4.34-4.34"/>
+        <circle cx="11" cy="11" r="8"/>
+    </svg>
+    <input type="search" placeholder="جستجو در کافه" aria-label="جستجوی محصولات">
+</div>
+<!-- back drop -->
+<div class="menu-overlay"></div>
+<!-- Main -->
 <main>
     <div class="container-site">
         <section class="hero">
@@ -79,33 +150,84 @@
         </section>
         <section class="drinks-icon">
             <li class="hot-coffee">
-                <svg fill="#35241B" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="-2.1664999999999996 -2.1664999999999996 25.997 25.997999999999998" xml:space="preserve" stroke="#35241B" stroke-width="0.00021664" transform="rotate(0)" color="rgb(53, 36, 27)"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC" stroke-width="1.3864960000000002"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <g> <g> <path d="M2.756,20.725h2.95c0.041,0.257,0.254,0.458,0.523,0.458h6.707c0.27,0,0.482-0.2,0.523-0.458h2.95 c0.499,0,0.903-0.404,0.903-0.903H1.854C1.854,20.321,2.258,20.725,2.756,20.725z"></path> <path d="M20.865,11.444c-0.752-0.609-1.811-0.619-2.508-0.542c0.02-0.486,0.031-0.983,0.031-1.5H0c0,4.97,0.752,8.556,5.511,9.894 h7.366c1.885-0.529,3.135-1.418,3.964-2.6c1.806-0.035,4.711-0.746,4.82-3.24C21.708,12.364,21.254,11.758,20.865,11.444z M17.598,15.27c0.346-0.889,0.551-1.889,0.664-2.988c0.488-0.08,1.329-0.131,1.754,0.215c0.078,0.064,0.321,0.262,0.293,0.901 C20.252,14.69,18.648,15.124,17.598,15.27z">
+                <svg fill="#35241B" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                     viewBox="-2.1664999999999996 -2.1664999999999996 25.997 25.997999999999998" xml:space="preserve"
+                     stroke="#35241B" stroke-width="0.00021664" transform="rotate(0)" color="rgb(53, 36, 27)"><g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC"
+                       stroke-width="1.3864960000000002"></g>
+                    <g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <g> <g> <path
+                            d="M2.756,20.725h2.95c0.041,0.257,0.254,0.458,0.523,0.458h6.707c0.27,0,0.482-0.2,0.523-0.458h2.95 c0.499,0,0.903-0.404,0.903-0.903H1.854C1.854,20.321,2.258,20.725,2.756,20.725z"></path>
+                        <path d="M20.865,11.444c-0.752-0.609-1.811-0.619-2.508-0.542c0.02-0.486,0.031-0.983,0.031-1.5H0c0,4.97,0.752,8.556,5.511,9.894 h7.366c1.885-0.529,3.135-1.418,3.964-2.6c1.806-0.035,4.711-0.746,4.82-3.24C21.708,12.364,21.254,11.758,20.865,11.444z M17.598,15.27c0.346-0.889,0.551-1.889,0.664-2.988c0.488-0.08,1.329-0.131,1.754,0.215c0.078,0.064,0.321,0.262,0.293,0.901 C20.252,14.69,18.648,15.124,17.598,15.27z">
                      </path>
-                    <path d="M7.491,8.704c0,0,3.5-0.257,1.896-3.208c-1.288-2.369-0.994-3.759,0.654-5.015c0,0-5.398,1.375-2.25,5.63 C8.946,7.965,7.491,8.704,7.491,8.704z"></path>
-                    <path d="M9.85,8.468c0,0,2.804-0.591,1.278-2.846c-0.554-0.978,0.21-1.327,0.21-1.327s-1.805,0.057-1.043,1.608 C10.905,7.15,10.724,7.858,9.85,8.468z"></path> </g> </g> </g>
+                        <path d="M7.491,8.704c0,0,3.5-0.257,1.896-3.208c-1.288-2.369-0.994-3.759,0.654-5.015c0,0-5.398,1.375-2.25,5.63 C8.946,7.965,7.491,8.704,7.491,8.704z"></path>
+                        <path d="M9.85,8.468c0,0,2.804-0.591,1.278-2.846c-0.554-0.978,0.21-1.327,0.21-1.327s-1.805,0.057-1.043,1.608 C10.905,7.15,10.724,7.858,9.85,8.468z"></path> </g> </g> </g>
                 </svg>
                 <span class="underMenu">Hot Coffee</span>
             </li>
             <li class="cold coffee">
-                <svg fill="#35241B" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 20.242 20.242" xml:space="preserve" stroke="#35241B" stroke-width="0.00020242000000000003" color="rgb(53, 36, 27)">
-                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <g>
+                <svg fill="#35241B" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                     xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 20.242 20.242" xml:space="preserve"
+                     stroke="#35241B" stroke-width="0.00020242000000000003" color="rgb(53, 36, 27)">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                    <g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <g>
                     <path d="M16.153,3.024H9.782L9.693,2.325c-0.059-0.653-0.567-1.924-2.06-2.06C6.188,0.134,3.463,0.006,3.347,0L3.298,1.054 c0.028,0.001,2.818,0.133,4.24,0.262C8.506,1.404,8.632,2.32,8.645,2.439l0.074,0.585H6.572H5.781v0.791v15.636v0.791h0.791h9.582 h0.791v-0.791V3.815V3.024H16.153z M16.153,19.451H6.572V3.815h2.247l0.545,4.307H7.1v10.801h8.526v-10.8h-5.198L9.882,3.815h6.271 V19.451z M10.946,13.089c0.276,0.099,0.42,0.403,0.322,0.679l-0.603,1.69c-0.099,0.276-0.403,0.421-0.679,0.322l-1.69-0.603 c-0.277-0.099-0.421-0.402-0.322-0.679l0.602-1.69c0.099-0.276,0.403-0.42,0.679-0.322L10.946,13.089z M14.735,10.553l-0.603,1.69 c-0.099,0.276-0.403,0.421-0.679,0.321l-1.69-0.602c-0.276-0.099-0.421-0.402-0.321-0.679l0.602-1.69 c0.1-0.277,0.402-0.421,0.679-0.322l1.69,0.602C14.688,9.973,14.833,10.277,14.735,10.553z M14.991,16.87 c0.102,0.274-0.039,0.581-0.314,0.683l-1.684,0.622c-0.274,0.103-0.58-0.039-0.682-0.313l-0.623-1.684 c-0.102-0.275,0.039-0.58,0.314-0.683l1.684-0.622c0.274-0.102,0.58,0.039,0.682,0.314L14.991,16.87z">
                     </path> </g> </g>
                 </svg>
                 <span class="underMenu">Cold Coffee</span>
             </li>
             <li class="cup-coffee">
-                <svg fill="#35241B" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 20.625 20.625" xml:space="preserve" stroke="#35241B" stroke-width="0.00020625" color="rgb(53, 36, 27)"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <g> <g>
-                    <path d="M16.18,6.147l-1.744,13.606H6.19L4.446,6.147H16.18 M16.18,5.275H4.446c-0.251,0-0.489,0.108-0.655,0.296 s-0.242,0.438-0.21,0.687l1.744,13.606c0.056,0.435,0.426,0.761,0.865,0.761h8.246c0.438,0,0.809-0.326,0.865-0.761l1.743-13.606 c0.031-0.249-0.046-0.499-0.211-0.687C16.669,5.383,16.43,5.275,16.18,5.275L16.18,5.275z"></path> <g>
+                <svg fill="#35241B" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                     xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 20.625 20.625" xml:space="preserve"
+                     stroke="#35241B" stroke-width="0.00020625" color="rgb(53, 36, 27)"><g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                    <g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <g> <g>
+                    <path d="M16.18,6.147l-1.744,13.606H6.19L4.446,6.147H16.18 M16.18,5.275H4.446c-0.251,0-0.489,0.108-0.655,0.296 s-0.242,0.438-0.21,0.687l1.744,13.606c0.056,0.435,0.426,0.761,0.865,0.761h8.246c0.438,0,0.809-0.326,0.865-0.761l1.743-13.606 c0.031-0.249-0.046-0.499-0.211-0.687C16.669,5.383,16.43,5.275,16.18,5.275L16.18,5.275z"></path>
+                        <g>
                     <path d="M16.089,1.645h-0.395c-0.2-0.009-0.804-0.105-1.075-0.938h-0.001C14.542,0.305,14.189,0,13.764,0H6.716 C6.291,0,5.938,0.305,5.861,0.707H5.86C5.589,1.54,4.986,1.637,4.785,1.645H4.537c-0.482,0-0.872,0.39-0.872,0.872V3.87 c0,0.482,0.39,0.872,0.872,0.872h11.553c0.481,0,0.872-0.39,0.872-0.872V2.517C16.961,2.036,16.57,1.645,16.089,1.645z M11.294,1.754H9.332c-0.231,0-0.418-0.187-0.418-0.418s0.187-0.418,0.418-0.418h1.962c0.231,0,0.418,0.187,0.418,0.418 C11.711,1.567,11.524,1.754,11.294,1.754z">
-                    </path> </g> <g> <path d="M11.487,10.42c-0.99-0.554-2.319-0.064-2.967,1.096c-0.648,1.158-0.371,2.547,0.619,3.102 c0.99,0.554,2.319,0.064,2.967-1.096C12.754,12.363,12.477,10.974,11.487,10.42z M10.564,12.941 c-0.237,1.664-1.457,1.138-1.457,1.138s0.671-0.074,0.771-1.147c0.066-2.553,1.754-1.91,1.754-1.91 C10.763,11.3,10.754,11.607,10.564,12.941z"></path> <path d="M10.312,8.586c-2.168,0-3.933,1.765-3.933,3.934c0,2.168,1.764,3.933,3.933,3.933c2.169,0,3.933-1.765,3.933-3.933 C14.246,10.351,12.481,8.586,10.312,8.586z M13.409,12.52c0,1.707-1.389,3.096-3.096,3.096c-1.707,0-3.096-1.389-3.096-3.096 c0-1.708,1.389-3.098,3.096-3.098C12.02,9.422,13.409,10.811,13.409,12.52z"></path> </g> </g> </g> </g>
+                    </path> </g>
+                        <g> <path
+                                d="M11.487,10.42c-0.99-0.554-2.319-0.064-2.967,1.096c-0.648,1.158-0.371,2.547,0.619,3.102 c0.99,0.554,2.319,0.064,2.967-1.096C12.754,12.363,12.477,10.974,11.487,10.42z M10.564,12.941 c-0.237,1.664-1.457,1.138-1.457,1.138s0.671-0.074,0.771-1.147c0.066-2.553,1.754-1.91,1.754-1.91 C10.763,11.3,10.754,11.607,10.564,12.941z"></path>
+                            <path d="M10.312,8.586c-2.168,0-3.933,1.765-3.933,3.934c0,2.168,1.764,3.933,3.933,3.933c2.169,0,3.933-1.765,3.933-3.933 C14.246,10.351,12.481,8.586,10.312,8.586z M13.409,12.52c0,1.707-1.389,3.096-3.096,3.096c-1.707,0-3.096-1.389-3.096-3.096 c0-1.708,1.389-3.098,3.096-3.098C12.02,9.422,13.409,10.811,13.409,12.52z"></path> </g> </g> </g> </g>
                 </svg>
                 <span class="underMenu">Cup Coffee</span>
             </li>
             <li class="dessert">
-                <svg viewBox="-6.4 -6.4 76.8 76.8" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--emojione-monotone" preserveAspectRatio="xMidYMid meet" fill="#35241B" stroke="#35241B" stroke-width="0.00064" color="rgb(53, 36, 27)"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC" stroke-width="0.128"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <g fill-rule="evenodd">
-                    <path d="M47.384 44.207c4.841-.655 8.772-4.719 8.776-9.125l-17.685 2.409c.093 4.382 4.079 7.366 8.909 6.716" fill="#64493E"> </path> <path d="M29.634 38.7c-4.853.66-8.625 4.729-8.441 9.042l17.409-2.35c-.093-4.34-4.111-7.354-8.968-6.692" fill="#64493E"> </path> <path d="M43.354 13.903a8.448 8.448 0 0 0-.162-.812l2.341.042l-2.765-3.192l1.924-2.669l-4.4-.462l-.506-4.037l-2.906 1.764L33.401 2l-.186 2.09a9.625 9.625 0 0 0-1.803-.187c-2.064 0-3.94.72-5.423 2.079c-3.274 3.005-4.437 7.943-4.438 11.26c0 .696.05 1.488.194 2.274C10.936 24.307 2 30.194 2 30.194V62l60-7.77V21.91c0-3.509-12.229-7.149-18.646-8.007M27.348 7.439c1.181-1.083 2.593-1.553 4.065-1.553c2.344 0 4.84 1.189 6.798 2.983c3.177 2.916 4.625 7.179 1.565 9.991c-2.615 2.4-7.181 3.457-10.679 3.457c-2.035 0-3.71-.358-4.429-1.018c-1.973-1.811-1.477-10.045 2.68-13.86m30.034 45.389L4 59.74v-6.95l53.388-7.036l-.006 7.074m.007-9.075L4 50.789v-5.994c1.376 2.89 4.714 4.633 8.488 4.123c4.783-.646 8.516-4.663 8.327-9.017L4 42.191v-1.367l53.396-6.841l-.007 9.77m.007-11.77L4 38.824v-6.892l53.4-7.023l-.004 7.074" fill="#64493E"> </path> <path d="M28.448 17.74l.712.662l.712-.662l-.712-.661z" fill="#64493E"> </path> <path d="M40.093 13.683l-.71-.662l-.712.662l.712.661z" fill="#64493E"> </path>
-                    <path d="M36.691 14.344l-.712-.661l-.71.661l.71.662z" fill="#64493E"> </path> <path d="M32.7 14.344l.71-.661l-.71-.662l-.713.662z" fill="#64493E"> </path> <path d="M37.176 10.991l-.711-.661l-.712.661l.712.662z" fill="#64493E"> </path> <path d="M35.098 8.153l-.712-.662l-.711.662l.711.662z" fill="#64493E"> </path> <path d="M31.987 11.263l.712-.662l-.712-.662l-.711.662z" fill="#64493E"> </path> <path d="M29.035 14.138l.711-.661l-.711-.663l-.713.663z" fill="#64493E"> </path> <path d="M32.162 17.329l.711.661l.713-.661l-.713-.662z" fill="#64493E"> </path> <path d="M38.838 17.434l-.712-.663l-.712.663l.712.661z" fill="#64493E"> </path> <path d="M35.269 20.756l.71-.662l-.71-.662l-.711.662z" fill="#64493E"> </path> <path d="M29.872 20.756l.712.661l.712-.661l-.712-.662z" fill="#64493E"> </path> <path d="M25.436 19.432l.712.662l.711-.662l-.711-.661z" fill="#64493E"> </path> <path d="M26.373 16.005l-.711-.661l-.71.661l.71.662z" fill="#64493E"> </path> <path d="M28.563 9.477l-.713-.662l-.712.662l.712.662z" fill="#64493E"> </path> <path d="M26.859 12.507l-.711-.661l-.711.661l.711.662z" fill="#64493E"> </path> <path d="M31.5 7.306l-.712-.661l-.711.661l.711.662z" fill="#64493E"> </path> </g> </g>
+                <svg viewBox="-6.4 -6.4 76.8 76.8" xmlns="http://www.w3.org/2000/svg"
+                     xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img"
+                     class="iconify iconify--emojione-monotone" preserveAspectRatio="xMidYMid meet" fill="#35241B"
+                     stroke="#35241B" stroke-width="0.00064" color="rgb(53, 36, 27)">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round" stroke="#CCCCCC"
+                       stroke-width="0.128"></g>
+                    <g id="SVGRepo_iconCarrier">
+                        <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+                        <g fill-rule="evenodd">
+                            <path d="M47.384 44.207c4.841-.655 8.772-4.719 8.776-9.125l-17.685 2.409c.093 4.382 4.079 7.366 8.909 6.716"
+                                  fill="#64493E"></path>
+                            <path d="M29.634 38.7c-4.853.66-8.625 4.729-8.441 9.042l17.409-2.35c-.093-4.34-4.111-7.354-8.968-6.692"
+                                  fill="#64493E"></path>
+                            <path d="M43.354 13.903a8.448 8.448 0 0 0-.162-.812l2.341.042l-2.765-3.192l1.924-2.669l-4.4-.462l-.506-4.037l-2.906 1.764L33.401 2l-.186 2.09a9.625 9.625 0 0 0-1.803-.187c-2.064 0-3.94.72-5.423 2.079c-3.274 3.005-4.437 7.943-4.438 11.26c0 .696.05 1.488.194 2.274C10.936 24.307 2 30.194 2 30.194V62l60-7.77V21.91c0-3.509-12.229-7.149-18.646-8.007M27.348 7.439c1.181-1.083 2.593-1.553 4.065-1.553c2.344 0 4.84 1.189 6.798 2.983c3.177 2.916 4.625 7.179 1.565 9.991c-2.615 2.4-7.181 3.457-10.679 3.457c-2.035 0-3.71-.358-4.429-1.018c-1.973-1.811-1.477-10.045 2.68-13.86m30.034 45.389L4 59.74v-6.95l53.388-7.036l-.006 7.074m.007-9.075L4 50.789v-5.994c1.376 2.89 4.714 4.633 8.488 4.123c4.783-.646 8.516-4.663 8.327-9.017L4 42.191v-1.367l53.396-6.841l-.007 9.77m.007-11.77L4 38.824v-6.892l53.4-7.023l-.004 7.074"
+                                  fill="#64493E"></path>
+                            <path d="M28.448 17.74l.712.662l.712-.662l-.712-.661z" fill="#64493E"></path>
+                            <path d="M40.093 13.683l-.71-.662l-.712.662l.712.661z" fill="#64493E"></path>
+                            <path d="M36.691 14.344l-.712-.661l-.71.661l.71.662z" fill="#64493E"></path>
+                            <path d="M32.7 14.344l.71-.661l-.71-.662l-.713.662z" fill="#64493E"></path>
+                            <path d="M37.176 10.991l-.711-.661l-.712.661l.712.662z" fill="#64493E"></path>
+                            <path d="M35.098 8.153l-.712-.662l-.711.662l.711.662z" fill="#64493E"></path>
+                            <path d="M31.987 11.263l.712-.662l-.712-.662l-.711.662z" fill="#64493E"></path>
+                            <path d="M29.035 14.138l.711-.661l-.711-.663l-.713.663z" fill="#64493E"></path>
+                            <path d="M32.162 17.329l.711.661l.713-.661l-.713-.662z" fill="#64493E"></path>
+                            <path d="M38.838 17.434l-.712-.663l-.712.663l.712.661z" fill="#64493E"></path>
+                            <path d="M35.269 20.756l.71-.662l-.71-.662l-.711.662z" fill="#64493E"></path>
+                            <path d="M29.872 20.756l.712.661l.712-.661l-.712-.662z" fill="#64493E"></path>
+                            <path d="M25.436 19.432l.712.662l.711-.662l-.711-.661z" fill="#64493E"></path>
+                            <path d="M26.373 16.005l-.711-.661l-.71.661l.71.662z" fill="#64493E"></path>
+                            <path d="M28.563 9.477l-.713-.662l-.712.662l.712.662z" fill="#64493E"></path>
+                            <path d="M26.859 12.507l-.711-.661l-.711.661l.711.662z" fill="#64493E"></path>
+                            <path d="M31.5 7.306l-.712-.661l-.711.661l.711.662z" fill="#64493E"></path>
+                        </g>
+                    </g>
                 </svg>
                 <span class="underMenu">Dessert</span>
             </li>
@@ -118,7 +240,9 @@
                 <div class="products-slider">
                     <button class="arrow arrow-right">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                            <path fill-rule="evenodd" d="M16.28 11.47a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06-1.06L14.69 12 7.72 5.03a.75.75 0 0 1 1.06-1.06l7.5 7.5Z" clip-rule="evenodd" />
+                            <path fill-rule="evenodd"
+                                  d="M16.28 11.47a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06-1.06L14.69 12 7.72 5.03a.75.75 0 0 1 1.06-1.06l7.5 7.5Z"
+                                  clip-rule="evenodd"/>
                         </svg>
                     </button>
                     <div class="list-card-products">
@@ -126,8 +250,9 @@
                             <div class="product-image">
                                 <img src="./images/lungo-coffee.png" alt="قهوه لانگو">
                                 <button class="heartBtn" type="button" aria-label="heart">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                         class="size-6">
+                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"/>
                                     </svg>
                                 </button>
                             </div>
@@ -135,15 +260,16 @@
                             <p class="description-product">طعم ملایم‌تر و حجم بیشتر از اسپرسو با عطر دلنشین قهوه</p>
                             <div class="price-product">
                                 <span class="price"> 200,000 تومان</span>
-                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن</button>
+                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن به سبد خرید</button>
                             </div>
                         </div>
                         <div class="card-product">
                             <div class="product-image">
                                 <img src="./images/Caramel-Dalgona-Coffee.png" alt="قهوه دالگونا">
                                 <button class="heartBtn" type="button" aria-label="heart">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                         class="size-6">
+                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"/>
                                     </svg>
                                 </button>
                             </div>
@@ -151,15 +277,16 @@
                             <p class="description-product">قهوه‌ای خامه‌ای و شیرین با فوم غلیظ و بافتی لطیف.</p>
                             <div class="price-product">
                                 <span class="price"> 200,000 تومان</span>
-                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن</button>
+                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن به سبد خرید</button>
                             </div>
                         </div>
                         <div class="card-product">
                             <div class="product-image">
                                 <img src="./images/iced-coffee.png" alt="قهوه آیس">
                                 <button class="heartBtn" type="button" aria-label="heart">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                         class="size-6">
+                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"/>
                                     </svg>
                                 </button>
                             </div>
@@ -167,15 +294,16 @@
                             <p class="description-product">ترکیبی خنک و دلچسب از قهوه و یخ، مناسب روزهای گرم.</p>
                             <div class="price-product">
                                 <span class="price"> 200,000 تومان</span>
-                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن</button>
+                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن به سبد خرید</button>
                             </div>
                         </div>
                         <div class="card-product">
                             <div class="product-image">
                                 <img src="./images/filter-coffee.png" alt="قهوه دمی">
                                 <button class="heartBtn" type="button" aria-label="heart">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                         class="size-6">
+                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"/>
                                     </svg>
                                 </button>
                             </div>
@@ -183,13 +311,15 @@
                             <p class="description-product">قهوه‌ای خوش‌عطر با طعمی متعادل و بافتی سبک و لطیف.</p>
                             <div class="price-product">
                                 <span class="price"> 200,000 تومان</span>
-                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن</button>
+                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن به سبد خرید</button>
                             </div>
                         </div>
                     </div>
                     <button class="arrow arrow-left">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                            <path fill-rule="evenodd" d="M7.72 12.53a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 1 1 1.06 1.06L9.31 12l6.97 6.97a.75.75 0 1 1-1.06 1.06l-7.5-7.5Z" clip-rule="evenodd" />
+                            <path fill-rule="evenodd"
+                                  d="M7.72 12.53a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 1 1 1.06 1.06L9.31 12l6.97 6.97a.75.75 0 1 1-1.06 1.06l-7.5-7.5Z"
+                                  clip-rule="evenodd"/>
                         </svg>
                     </button>
                 </div>
@@ -199,7 +329,9 @@
                 <div class="products-slider">
                     <button class="arrow arrow-right">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                            <path fill-rule="evenodd" d="M16.28 11.47a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06-1.06L14.69 12 7.72 5.03a.75.75 0 0 1 1.06-1.06l7.5 7.5Z" clip-rule="evenodd" />
+                            <path fill-rule="evenodd"
+                                  d="M16.28 11.47a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06-1.06L14.69 12 7.72 5.03a.75.75 0 0 1 1.06-1.06l7.5 7.5Z"
+                                  clip-rule="evenodd"/>
                         </svg>
                     </button>
                     <div class="list-card-products">
@@ -207,24 +339,27 @@
                             <div class="product-image">
                                 <img src="./images/Gulab%20Jamun.png" alt="گلاب جامون">
                                 <button class="heartBtn" type="button" aria-label="heart">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                         class="size-6">
+                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"/>
                                     </svg>
                                 </button>
                             </div>
                             <h3 class="title-product">گلاب جامون</h3>
-                            <p class="description-product">شیرینی نرم و لطیف هندی با شهد معطر و تزیین پسته و خلال بادام.</p>
+                            <p class="description-product">شیرینی نرم و لطیف هندی با شهد معطر و تزیین پسته و خلال
+                                بادام.</p>
                             <div class="price-product">
                                 <span class="price"> 200,000 تومان</span>
-                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن</button>
+                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن به سبد خرید</button>
                             </div>
                         </div>
                         <div class="card-product">
                             <div class="product-image">
                                 <img src="./images/Tiramisu.png" alt="شکلات تیرامیسو">
                                 <button class="heartBtn" type="button" aria-label="heart">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                         class="size-6">
+                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"/>
                                     </svg>
                                 </button>
                             </div>
@@ -232,15 +367,16 @@
                             <p class="description-product">دسری خامه‌ای و لطیف با لایه‌های قهوه، بیسکویت و شکلات.</p>
                             <div class="price-product">
                                 <span class="price"> 200,000 تومان</span>
-                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن</button>
+                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن به سبد خرید</button>
                             </div>
                         </div>
                         <div class="card-product">
                             <div class="product-image">
                                 <img src="./images/churros.png" alt="بامیه اسپانیایی">
                                 <button class="heartBtn" type="button" aria-label="heart">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                         class="size-6">
+                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"/>
                                     </svg>
                                 </button>
                             </div>
@@ -248,15 +384,16 @@
                             <p class="description-product">شیرینی ترد و طلایی با عطر دارچین، همراه با سس شکلات غلیظ.</p>
                             <div class="price-product">
                                 <span class="price">200,000 تومان</span>
-                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن</button>
+                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن به سبد خرید</button>
                             </div>
                         </div>
                         <div class="card-product">
                             <div class="product-image">
                                 <img src="./images/Chocolate%20Lamingtons.png" alt="کیک لمینگتون">
                                 <button class="heartBtn" type="button" aria-label="heart">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z" />
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                         class="size-6">
+                                        <path d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"/>
                                     </svg>
                                 </button>
                             </div>
@@ -264,13 +401,15 @@
                             <p class="description-product">کیک شکلاتی نرم با لایه خامه و پوششی از پودر نارگیل.</p>
                             <div class="price-product">
                                 <span class="price"> 200,000 تومان</span>
-                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن</button>
+                                <button class="addBtn" type="button" aria-label="افزودن به سبد خرید">افزودن به سبد خرید</button>
                             </div>
                         </div>
                     </div>
                     <button class="arrow arrow-left">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                            <path fill-rule="evenodd" d="M7.72 12.53a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 1 1 1.06 1.06L9.31 12l6.97 6.97a.75.75 0 1 1-1.06 1.06l-7.5-7.5Z" clip-rule="evenodd" />
+                            <path fill-rule="evenodd"
+                                  d="M7.72 12.53a.75.75 0 0 1 0-1.06l7.5-7.5a.75.75 0 1 1 1.06 1.06L9.31 12l6.97 6.97a.75.75 0 1 1-1.06 1.06l-7.5-7.5Z"
+                                  clip-rule="evenodd"/>
                         </svg>
                     </button>
                 </div>
@@ -290,20 +429,35 @@
                                 </div>
                             </div>
                             <div class="rating-comment">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
                             </div>
                         </div>
@@ -318,20 +472,35 @@
                                 </div>
                             </div>
                             <div class="rating-comment">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
                             </div>
                         </div>
@@ -346,24 +515,40 @@
                                 </div>
                             </div>
                             <div class="rating-comment">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                                    <path fill-rule="evenodd" d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z" clip-rule="evenodd" />
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                                     class="size-6">
+                                    <path fill-rule="evenodd"
+                                          d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                                          clip-rule="evenodd"/>
                                 </svg>
                             </div>
                         </div>
-                        <p>یکی از بهترین تجربه‌های من از کافه‌گردی بود. طعم قهوه‌ها و برخورد صمیمانه پرسنل واقعاً لذت‌بخشه.</p>
+                        <p>یکی از بهترین تجربه‌های من از کافه‌گردی بود. طعم قهوه‌ها و برخورد صمیمانه پرسنل واقعاً
+                            لذت‌بخشه.</p>
                     </div>
                 </div>
                 <div class="comments-dots">
@@ -382,12 +567,14 @@
         </div>
     </div>
 </main>
+<!-- Footer -->
 <footer id="footer">
     <div class="footer-container">
         <div class="brand">
             <h3>Brew Haven
                 <svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"
-                     width="583.05px" height="583.05px" viewBox="0 0 583.05 583.05" style="enable-background:new 0 0 583.05 583.05;"
+                     width="583.05px" height="583.05px" viewBox="0 0 583.05 583.05"
+                     style="enable-background:new 0 0 583.05 583.05;"
                      xml:space="preserve">
             <g>
 	        <g id="Layer_1_37_">
@@ -410,16 +597,24 @@
             <p>جایی برای لذت بردن از قهوه‌های با کیفیت در فضایی آرام و دلنشین</p>
             <div class="social-media">
                 <a href="#">
-                    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Instagram</title><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+                    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Instagram</title>
+                        <path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/>
+                    </svg>
                 </a>
                 <a href="#">
-                    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Telegram</title><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Telegram</title>
+                        <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                    </svg>
                 </a>
                 <a href="#">
-                    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>WhatsApp</title><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>WhatsApp</title>
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
                 </a>
                 <a href="#">
-                    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Aparat</title><path d="M12.0014 1.5938C2.7317 1.5906-1.9119 12.7965 4.641 19.3515c2.975 2.976 7.4496 3.8669 11.3374 2.257 3.8877-1.61 6.4228-5.4036 6.4228-9.6116 0-5.7441-4.6555-10.4012-10.3997-10.4031zM6.11 6.783c.5011-2.5982 3.8927-3.2936 5.376-1.1028 1.4834 2.1907-.4216 5.0816-3.02 4.5822-1.6118-.3098-2.6668-1.868-2.356-3.4794zm4.322 8.9882c-.5045 2.5971-3.8965 3.288-5.377 1.0959-1.4807-2.1922.427-5.0807 3.0247-4.5789 1.612.3114 2.6655 1.8714 2.3524 3.483zm1.2605-2.405c-1.1528-.2231-1.4625-1.7273-.4917-2.3877.9708-.6604 2.256.18 2.0401 1.3343-.1347.7198-.8294 1.1924-1.5484 1.0533zm6.197 3.8375c-.501 2.5981-3.8927 3.2935-5.376 1.1028-1.4834-2.1908.4217-5.0817 3.0201-4.5822 1.6117.3097 2.6667 1.8679 2.356 3.4794zm-1.9662-5.5018c-2.5981-.501-3.2935-3.8962-1.1027-5.3795 2.1907-1.4834 5.0816.4216 4.5822 3.02-.3082 1.6132-1.8668 2.6701-3.4795 2.3595zm-2.3348 11.5618l2.2646.611c1.9827.5263 4.0167-.6542 4.5433-2.6368l.639-2.4016a11.3828 11.3828 0 0 1-7.4469 4.4274zM21.232 3.5985l-2.363-.6284a11.3757 11.3757 0 0 1 4.3538 7.619l.6495-2.4578c.5194-1.9804-.6615-4.0076-2.6403-4.5328zM.6713 13.8086l-.5407 2.04c-.5263 1.9826.6542 4.0166 2.6368 4.5432l2.1066.5618a11.3792 11.3792 0 0 1-4.2027-7.145zM10.3583.702L8.1498.1261C6.166-.4024 4.1296.7785 3.603 2.763l-.5512 2.082A11.3757 11.3757 0 0 1 10.3583.702Z"/></svg>
+                    <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Aparat</title>
+                        <path d="M12.0014 1.5938C2.7317 1.5906-1.9119 12.7965 4.641 19.3515c2.975 2.976 7.4496 3.8669 11.3374 2.257 3.8877-1.61 6.4228-5.4036 6.4228-9.6116 0-5.7441-4.6555-10.4012-10.3997-10.4031zM6.11 6.783c.5011-2.5982 3.8927-3.2936 5.376-1.1028 1.4834 2.1907-.4216 5.0816-3.02 4.5822-1.6118-.3098-2.6668-1.868-2.356-3.4794zm4.322 8.9882c-.5045 2.5971-3.8965 3.288-5.377 1.0959-1.4807-2.1922.427-5.0807 3.0247-4.5789 1.612.3114 2.6655 1.8714 2.3524 3.483zm1.2605-2.405c-1.1528-.2231-1.4625-1.7273-.4917-2.3877.9708-.6604 2.256.18 2.0401 1.3343-.1347.7198-.8294 1.1924-1.5484 1.0533zm6.197 3.8375c-.501 2.5981-3.8927 3.2935-5.376 1.1028-1.4834-2.1908.4217-5.0817 3.0201-4.5822 1.6117.3097 2.6667 1.8679 2.356 3.4794zm-1.9662-5.5018c-2.5981-.501-3.2935-3.8962-1.1027-5.3795 2.1907-1.4834 5.0816.4216 4.5822 3.02-.3082 1.6132-1.8668 2.6701-3.4795 2.3595zm-2.3348 11.5618l2.2646.611c1.9827.5263 4.0167-.6542 4.5433-2.6368l.639-2.4016a11.3828 11.3828 0 0 1-7.4469 4.4274zM21.232 3.5985l-2.363-.6284a11.3757 11.3757 0 0 1 4.3538 7.619l.6495-2.4578c.5194-1.9804-.6615-4.0076-2.6403-4.5328zM.6713 13.8086l-.5407 2.04c-.5263 1.9826.6542 4.0166 2.6368 4.5432l2.1066.5618a11.3792 11.3792 0 0 1-4.2027-7.145zM10.3583.702L8.1498.1261C6.166-.4024 4.1296.7785 3.603 2.763l-.5512 2.082A11.3757 11.3757 0 0 1 10.3583.702Z"/>
+                    </svg>
                 </a>
             </div>
         </div>
@@ -441,20 +636,24 @@
                 <div class="location info-site">
                     <span>تهران، خیابان آزادی، پلاک 133</span>
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                        <path fill-rule="evenodd" d="m11.54 22.351.07.04.028.016a.76.76 0 0 0 .723 0l.028-.015.071-.041a16.975 16.975 0 0 0 1.144-.742 19.58 19.58 0 0 0 2.683-2.282c1.944-1.99 3.963-4.98 3.963-8.827a8.25 8.25 0 0 0-16.5 0c0 3.846 2.02 6.837 3.963 8.827a19.58 19.58 0 0 0 2.682 2.282 16.975 16.975 0 0 0 1.145.742ZM12 13.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z" clip-rule="evenodd" />
+                        <path fill-rule="evenodd"
+                              d="m11.54 22.351.07.04.028.016a.76.76 0 0 0 .723 0l.028-.015.071-.041a16.975 16.975 0 0 0 1.144-.742 19.58 19.58 0 0 0 2.683-2.282c1.944-1.99 3.963-4.98 3.963-8.827a8.25 8.25 0 0 0-16.5 0c0 3.846 2.02 6.837 3.963 8.827a19.58 19.58 0 0 0 2.682 2.282 16.975 16.975 0 0 0 1.145.742ZM12 13.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"
+                              clip-rule="evenodd"/>
                     </svg>
                 </div>
                 <div class="telefon info-site">
                     <span>021-12345678</span>
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                        <path fill-rule="evenodd" d="M1.5 4.5a3 3 0 0 1 3-3h1.372c.86 0 1.61.586 1.819 1.42l1.105 4.423a1.875 1.875 0 0 1-.694 1.955l-1.293.97c-.135.101-.164.249-.126.352a11.285 11.285 0 0 0 6.697 6.697c.103.038.25.009.352-.126l.97-1.293a1.875 1.875 0 0 1 1.955-.694l4.423 1.105c.834.209 1.42.959 1.42 1.82V19.5a3 3 0 0 1-3 3h-2.25C8.552 22.5 1.5 15.448 1.5 6.75V4.5Z" clip-rule="evenodd" />
+                        <path fill-rule="evenodd"
+                              d="M1.5 4.5a3 3 0 0 1 3-3h1.372c.86 0 1.61.586 1.819 1.42l1.105 4.423a1.875 1.875 0 0 1-.694 1.955l-1.293.97c-.135.101-.164.249-.126.352a11.285 11.285 0 0 0 6.697 6.697c.103.038.25.009.352-.126l.97-1.293a1.875 1.875 0 0 1 1.955-.694l4.423 1.105c.834.209 1.42.959 1.42 1.82V19.5a3 3 0 0 1-3 3h-2.25C8.552 22.5 1.5 15.448 1.5 6.75V4.5Z"
+                              clip-rule="evenodd"/>
                     </svg>
                 </div>
                 <div class="web-site info-site">
                     <span>info@brewhaven.ir</span>
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
-                        <path d="M1.5 8.67v8.58a3 3 0 0 0 3 3h15a3 3 0 0 0 3-3V8.67l-8.928 5.493a3 3 0 0 1-3.144 0L1.5 8.67Z" />
-                        <path d="M22.5 6.908V6.75a3 3 0 0 0-3-3h-15a3 3 0 0 0-3 3v.158l9.714 5.978a1.5 1.5 0 0 0 1.572 0L22.5 6.908Z" />
+                        <path d="M1.5 8.67v8.58a3 3 0 0 0 3 3h15a3 3 0 0 0 3-3V8.67l-8.928 5.493a3 3 0 0 1-3.144 0L1.5 8.67Z"/>
+                        <path d="M22.5 6.908V6.75a3 3 0 0 0-3-3h-15a3 3 0 0 0-3 3v.158l9.714 5.978a1.5 1.5 0 0 0 1.572 0L22.5 6.908Z"/>
                     </svg>
                 </div>
 
@@ -464,21 +663,22 @@
     <div class="footer-divider">
         <span></span>
         <svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"
-             width="583.05px" height="583.05px" viewBox="0 0 583.05 583.05" style="enable-background:new 0 0 583.05 583.05;"
+             width="583.05px" height="583.05px" viewBox="0 0 583.05 583.05"
+             style="enable-background:new 0 0 583.05 583.05;"
              xml:space="preserve">
             <g>
 	        <g id="Layer_1_37_">
 		    <g>
 			<path d="M217.575,231.15c30.6-49.725,73.95-87.975,122.399-108.375C297.9,42.45,221.4-4.725,148.725,0.375
 				c33.15,36.975,61.2,100.725,66.3,206.55C216.3,215.85,217.575,223.5,217.575,231.15z"/>
-            <path d="M152.55,210.75C147.45,93.45,110.475,45,81.15,24.6c-71.4,47.175-98.175,155.55-61.2,257.55
+                <path d="M152.55,210.75C147.45,93.45,110.475,45,81.15,24.6c-71.4,47.175-98.175,155.55-61.2,257.55
 				c29.325,79.05,89.25,133.874,153,151.725c-3.825-30.601-3.825-62.476,2.55-94.351C164.025,302.55,155.1,260.475,152.55,210.75z"
-            />
-            <path d="M501.9,168.675c-29.325,20.4-66.301,68.85-71.4,184.875c-5.1,105.825-36.975,178.5-77.775,228.225
+                />
+                <path d="M501.9,168.675c-29.325,20.4-66.301,68.85-71.4,184.875c-5.1,105.825-36.975,178.5-77.775,228.225
 				c5.101,0,10.2,1.275,15.301,1.275c79.05,0,159.375-62.475,195.074-156.825C600.075,322.95,573.3,215.85,501.9,168.675z"/>
-            <path d="M433.05,145.725c-3.825,0-7.649,0-12.75,0c-79.05,0-159.375,61.2-195.075,156.825
+                <path d="M433.05,145.725c-3.825,0-7.649,0-12.75,0c-79.05,0-159.375,61.2-195.075,156.825
 				c-38.25,103.275-10.2,210.375,61.2,257.55c39.525-40.8,75.226-104.55,79.05-207.825C371.85,245.175,399.9,182.7,433.05,145.725z"
-            />
+                />
 		    </g>
 	        </g>
             </g>
@@ -486,9 +686,18 @@
         <span></span>
     </div>
     <div class="copyRight">
-        <span>2026 Brew Haven</span>
-        <span>© تمامی حقوق مادی و معنوی این سایت محفوظ است</span>
+        <span class="year-cafe">2026 Brew Haven</span>
+        <span class="copy-right-site">© تمامی حقوق مادی و معنوی این سایت محفوظ است</span>
     </div>
 </footer>
+<!-- back to top -->
+<button class="back-to-top" aria-label="بازگشت به بالای صفحه">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+        <path fill-rule="evenodd"
+              d="M11.47 7.72a.75.75 0 0 1 1.06 0l7.5 7.5a.75.75 0 1 1-1.06 1.06L12 9.31l-6.97 6.97a.75.75 0 0 1-1.06-1.06l7.5-7.5Z"
+              clip-rule="evenodd"/>
+    </svg>
+</button>
+<script src="js/script.js"></script>
 </body>
 </html>
