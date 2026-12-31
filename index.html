@@ -13,7 +13,7 @@
     <div class="container-site">
         <nav>
             <div class="right-menu">
-                <button class="hamburger-menu" aria-label="باز کردن منو" aria-expanded="">
+                <button class="hamburger-menu" aria-label="باز کردن منو" aria-expanded="false">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                          stroke="currentColor"
                          stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
@@ -84,11 +84,11 @@
                         </svg>
                     </button>
                     <ul class="dropdown-menu">
-                        <li><a href="#home">خانه</a></li>
-                        <li><a href="#coffee">قهوه</a></li>
-                        <li><a href="#dessert">کیک و دسر</a></li>
-                        <li><a href="#about">درباره ما</a></li>
-                        <li><a href="#contact">تماس با ما</a></li>
+                        <li><a class="menu-links" href="#home">خانه</a></li>
+                        <li><a class="menu-links" href="#coffee">قهوه</a></li>
+                        <li><a class="menu-links" href="#dessert">کیک و دسر</a></li>
+                        <li><a class="menu-links" href="#about">درباره ما</a></li>
+                        <li><a class="menu-links" href="#contact">تماس با ما</a></li>
                     </ul>
                 </div>
             </div>
@@ -101,7 +101,7 @@
             </ul>
             <div class="left-menu">
                 <form class="search">
-                    <input type="search" placeholder="جستجو در کافه" aria-label="جستجو">
+                    <input class="search-Input" type="search" placeholder="جستجو در کافه" aria-label="جستجو">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
                              stroke="currentColor"
                              stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
@@ -125,6 +125,8 @@
             </div>
         </nav>
     </div>
+    <!-- back drop -->
+    <div class="menu-overlay"></div>
 </header>
 <div class="search-bar">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -136,8 +138,6 @@
     </svg>
     <input type="search" placeholder="جستجو در کافه" aria-label="جستجوی محصولات">
 </div>
-<!-- back drop -->
-<div class="menu-overlay"></div>
 <!-- Main -->
 <main>
     <div class="container-site">
