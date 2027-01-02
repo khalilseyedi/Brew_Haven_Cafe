@@ -6,6 +6,7 @@
 - HTML5
 - CSS3
 - Responsive Design
+- Javascript
 
 ## امکانات و بخش‌ها
 - صفحه اصلی و معرفی کافه
