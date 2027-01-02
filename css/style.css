@@ -231,7 +231,7 @@ nav{
 .menu-overlay {
     position: fixed;
     inset: 0;
-    background-color: rgba(0, 0, 0, 0.45);
+    background-color: rgba(0, 0, 0, 0.55);
     z-index: 1001;
     opacity: 0;
     visibility: hidden;
@@ -407,6 +407,27 @@ h3.title-product{
     font-size: 0.8rem;
     text-align: center;
 }
+.search-results{
+    padding: 0.5rem 1rem 2rem 1rem;
+}
+.search-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 0 1rem;
+    margin-top: 1rem;
+}
+.title-result{
+    margin: 1rem;
+    font-size: 1rem;
+    color: var(--color-brown);
+}
+.no-result {
+    text-align: center;
+    display: none;
+    color: var(--color-brown);
+}
+
 .banner img{
     width: 100%;
 }
@@ -922,6 +943,19 @@ html{
     }
     .products-slider{
         position: relative;
+    }
+    .search-results {
+        display: none;
+    }
+    .search-grid{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+    .title-result{
+        margin: 1rem;
+        font-size: 1.2rem;
     }
     .coffee-products, .dessert-products{
         width: 90%;
